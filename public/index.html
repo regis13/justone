@@ -7,13 +7,8 @@
     <title>Just One: the word-guessing party game, online with friends</title>
     <meta name="description" content="Play the cooperative word-guessing party game online with friends. Give one-word hints to help a teammate guess the secret word, but identical hints cancel out. Free, no sign-up, everyone plays on their own phone.">
     <meta property="og:type" content="website">
-    <meta property="og:url" content="https://justone.hoist.workers.dev/">
     <meta property="og:title" content="Just One: the word-guessing party game, online with friends">
     <meta property="og:description" content="Give one-word hints to help a teammate guess the secret word, but identical hints cancel out. Free, no sign-up.">
-    <meta property="og:image" content="https://justone.hoist.workers.dev/og-image.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="Just One: the word-guessing party game, online with friends">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="icon" href="/favicon.ico" sizes="any">
@@ -21,7 +16,7 @@
     <meta name="theme-color" content="#fff4df">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Baloo+2:wght@500;600;700;800&family=Patrick+Hand&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&family=Baloo+2:wght@500;600;700;800&family=Nunito:wght@500;600;700;800&family=Pangolin&family=Patrick+Hand&family=Rubik:wght@800&display=swap" rel="stylesheet">
 
     <style>
         :root {
@@ -56,7 +51,7 @@
             background-color: var(--paper);
             background-image: radial-gradient(var(--dots) 1.4px, transparent 1.4px);
             background-size: 22px 22px;
-            font-family: 'Baloo 2', system-ui, sans-serif;
+            font-family: 'Baloo 2', 'Nunito', system-ui, sans-serif;
             font-size: 18px;
             line-height: 1.4;
         }
@@ -89,7 +84,7 @@
             align-items: center;
             gap: 10px;
             margin: 0;
-            font-family: 'Bagel Fat One', 'Baloo 2', sans-serif;
+            font-family: 'Bagel Fat One', 'Rubik', sans-serif;
             font-weight: 400;
             font-size: 44px;
             line-height: 1;
@@ -131,7 +126,7 @@
         .game-chip code {
             overflow-wrap: anywhere;
             min-width: 0;
-            font-family: 'Patrick Hand', cursive;
+            font-family: 'Patrick Hand', 'Pangolin', cursive;
             font-size: 22px;
         }
 
@@ -249,7 +244,7 @@
         }
 
         .hand {
-            font-family: 'Patrick Hand', cursive;
+            font-family: 'Patrick Hand', 'Pangolin', cursive;
         }
 
         .muted {
@@ -448,7 +443,7 @@
             color: #fff;
             border: 3px solid var(--ink);
             border-radius: 10px;
-            font-family: 'Bagel Fat One', sans-serif;
+            font-family: 'Bagel Fat One', 'Rubik', sans-serif;
             font-size: 16px;
             transform: rotate(4deg);
             animation: wiggle 2.4s ease-in-out infinite;
@@ -487,7 +482,7 @@
             border: 3px solid var(--ink);
             border-radius: 14px;
             box-shadow: var(--shadow);
-            font-family: 'Patrick Hand', cursive;
+            font-family: 'Patrick Hand', 'Pangolin', cursive;
             font-size: 40px;
             line-height: 1.1;
             max-width: 100%;
@@ -599,7 +594,7 @@
             border-top: 12px solid var(--c);
             border-radius: 12px;
             box-shadow: var(--shadow);
-            font-family: 'Patrick Hand', cursive;
+            font-family: 'Patrick Hand', 'Pangolin', cursive;
             font-size: 30px;
             line-height: 1.05;
             text-align: center;
@@ -664,7 +659,7 @@
         }
 
         .board.ready .tick {
-            font-family: 'Baloo 2', sans-serif;
+            font-family: 'Baloo 2', 'Nunito', sans-serif;
             font-weight: 800;
             font-size: 18px;
             padding: 0 10px;
@@ -674,14 +669,14 @@
         }
 
         .board.guesser {
-            font-family: 'Bagel Fat One', sans-serif;
+            font-family: 'Bagel Fat One', 'Rubik', sans-serif;
             font-size: 46px;
             background: color-mix(in srgb, var(--c) 15%, #fff);
         }
 
         .board.guessing-word {
             font-size: 30px;
-            font-family: 'Patrick Hand', cursive;
+            font-family: 'Patrick Hand', 'Pangolin', cursive;
             background: color-mix(in srgb, var(--c) 15%, #fff);
         }
 
@@ -760,7 +755,7 @@
         }
 
         .last-round .word {
-            font-family: 'Patrick Hand', cursive;
+            font-family: 'Patrick Hand', 'Pangolin', cursive;
             font-size: 34px;
             line-height: 1.1;
         }
@@ -784,12 +779,12 @@
             background: var(--paper);
             border: 2px solid var(--ink);
             border-radius: 999px;
-            font-family: 'Patrick Hand', cursive;
+            font-family: 'Patrick Hand', 'Pangolin', cursive;
             font-size: 20px;
         }
 
         .chip small {
-            font-family: 'Baloo 2', sans-serif;
+            font-family: 'Baloo 2', 'Nunito', sans-serif;
             font-size: 13px;
             color: var(--muted);
         }
@@ -811,7 +806,7 @@
             padding: 4px 14px 0;
             border: 4px solid currentColor;
             border-radius: 10px;
-            font-family: 'Bagel Fat One', sans-serif;
+            font-family: 'Bagel Fat One', 'Rubik', sans-serif;
             font-size: 26px;
             text-transform: uppercase;
             transform: rotate(-9deg);
@@ -1044,6 +1039,37 @@
                 transition: none !important;
             }
         }
+
+        :lang(ru) .prompt.your-turn::before {
+            content: "Ваш ход!";
+        }
+
+        :lang(uk) .prompt.your-turn::before {
+            content: "Ваш хід!";
+        }
+
+        :lang(ru) .easel.me .name::after {
+            content: " (вы)";
+        }
+
+        :lang(uk) .easel.me .name::after {
+            content: " (ви)";
+        }
+
+        .langs {
+            display: flex;
+            justify-content: center;
+            gap: 8px;
+            margin: 0 0 12px;
+        }
+
+        .langs[hidden] {
+            display: none;
+        }
+
+        .langs [aria-pressed="true"] {
+            background: var(--sun);
+        }
     </style>
 </head>
 
@@ -1051,62 +1077,68 @@
     <header>
         <h1 class="logo"><a href="/">Just <span class="one">One</span></a></h1>
         <div class="game-chip" id="game_chip" hidden>
-            Game <code id="game_chip_id"></code>
-            <button class="small plain" id="copy_link" type="button">Copy link</button>
+            <span data-t>Game</span> <code id="game_chip_id"></code>
+            <button class="small plain" id="copy_link" type="button" data-t>Copy link</button>
         </div>
     </header>
+
+    <nav class="langs" id="langs">
+        <button type="button" class="small plain" data-lang="en">English</button>
+        <button type="button" class="small plain" data-lang="ru">Русский</button>
+        <button type="button" class="small plain" data-lang="uk">Українська</button>
+    </nav>
 
     <div class="banner" id="banner" role="status" hidden></div>
 
     <main>
-        <p class="intro" id="intro">
-            Give a one-word hint to help a teammate guess the secret word. The catch: identical hints
-            cancel out, so be clever, but not <em>too</em> clever. Start a game, share the link, and
-            everyone plays on their own phone.
+        <p class="intro" id="intro" data-t>
+            Give a one-word hint to help a teammate guess the secret word. The catch: identical hints cancel out, so be clever, but not too clever. Start a game, share the link, and everyone plays on their own phone.
         </p>
 
         <!-- joining or creating a game -->
         <section id="lobby" class="card lobby">
             <div class="tabs" role="tablist">
-                <button type="button" role="tab" id="tab_join" aria-selected="true">Join a game</button>
-                <button type="button" role="tab" id="tab_new" aria-selected="false">Start a new game</button>
+                <button type="button" role="tab" id="tab_join" aria-selected="true" data-t>Join a game</button>
+                <button type="button" role="tab" id="tab_new" aria-selected="false" data-t>Start a new game</button>
             </div>
 
             <form id="join_form" class="form" autocomplete="on">
-                <label for="join_game_id">Game id</label>
+                <label for="join_game_id" data-t>Game id</label>
                 <input id="join_game_id" name="game_id" placeholder="from your host" data-label="a game id" autocomplete="off">
-                <label for="join_name">Your name</label>
-                <input id="join_name" name="name" placeholder="what friends call you" data-label="your name" autocomplete="nickname">
-                <label for="join_password">Password</label>
-                <input id="join_password" name="password" placeholder="anything" data-label="a password" autocomplete="off">
-                <span class="hint muted">Use the same name and password to get back into a game.</span>
+                <label for="join_name" data-t>Your name</label>
+                <input id="join_name" name="name" placeholder="what friends call you" data-label="your name" autocomplete="nickname" maxlength="40">
+                <label for="join_password" data-t>Password</label>
+                <input id="join_password" name="password" placeholder="anything" data-label="a password" autocomplete="off" maxlength="40">
+                <span class="hint muted" data-t>Use the same name and password to get back into a game.</span>
                 <div class="actions">
-                    <button type="submit" class="go">Join game</button>
+                    <button type="submit" class="go" data-t>Join game</button>
                     <span class="error" id="join_error"></span>
                 </div>
             </form>
 
             <form id="new_form" class="form" autocomplete="on" hidden>
-                <label for="new_game_id">Game id</label>
+                <label for="new_game_id" data-t>Game id</label>
                 <input id="new_game_id" name="game_id" placeholder="leave empty for a random id" autocomplete="off">
-                <label for="new_name">Your name</label>
-                <input id="new_name" name="name" placeholder="what friends call you" data-label="your name" autocomplete="nickname">
-                <label for="new_password">Password</label>
-                <input id="new_password" name="password" placeholder="anything" data-label="a password" autocomplete="off">
-                <span class="hint muted">Use the same name and password to get back into a game.</span>
-                <label for="new_word_list">Language</label>
+                <label for="new_name" data-t>Your name</label>
+                <input id="new_name" name="name" placeholder="what friends call you" data-label="your name" autocomplete="nickname" maxlength="40">
+                <label for="new_password" data-t>Password</label>
+                <input id="new_password" name="password" placeholder="anything" data-label="a password" autocomplete="off" maxlength="40">
+                <span class="hint muted" data-t>Use the same name and password to get back into a game.</span>
+                <label for="new_word_list" data-t>Language</label>
                 <select id="new_word_list" name="word_list">
-                    <option value="dutch">Dutch</option>
-                    <option value="english" selected>English</option>
-                    <option value="french">French</option>
-                    <option value="german">German</option>
-                    <option value="hungarian">Hungarian</option>
-                    <option value="italian">Italian</option>
+                    <option value="dutch" data-t>Dutch</option>
+                    <option value="english" selected data-t>English</option>
+                    <option value="french" data-t>French</option>
+                    <option value="german" data-t>German</option>
+                    <option value="hungarian" data-t>Hungarian</option>
+                    <option value="italian" data-t>Italian</option>
+                    <option value="russian" data-t>Russian</option>
+                    <option value="ukrainian" data-t>Ukrainian</option>
                 </select>
-                <label for="new_word_count">Words</label>
+                <label for="new_word_count" data-t>Words</label>
                 <input id="new_word_count" name="word_count" type="number" min="1" max="100" value="13">
                 <div class="actions">
-                    <button type="submit" class="go">Create game</button>
+                    <button type="submit" class="go" data-t>Create game</button>
                     <span class="error" id="new_error"></span>
                 </div>
             </form>
@@ -1115,8 +1147,8 @@
         <!-- the game itself -->
         <section id="game" hidden>
             <div class="status" id="status" hidden>
-                <div class="stat score">⭐ Score <b id="score">0</b></div>
-                <div class="stat">💬 Words left <b id="words_left">13</b></div>
+                <div class="stat score">⭐ <span data-t>Score</span> <b id="score">0</b></div>
+                <div class="stat">💬 <span data-t>Words left</span> <b id="words_left">13</b></div>
             </div>
 
             <div class="card prompt" id="prompt"></div>
@@ -1127,12 +1159,12 @@
         </section>
 
         <section class="quotes" id="quotes">
-            <h3>Overheard at the table</h3>
+            <h3 data-t>Overheard at the table</h3>
             <div class="bubbles">
-                <blockquote class="bubble">I'm going to pick the third-most obvious one.<cite>Andreas</cite></blockquote>
-                <blockquote class="bubble">I have an obscure hint: how much do you know about Polynesian agricultural societies?<cite>Ben</cite></blockquote>
-                <blockquote class="bubble">Your hint is 'numan'?! What does that even mean?<cite>Sandra</cite></blockquote>
-                <blockquote class="bubble">Two clues left? Only a real chicken would pass.<cite>Michael</cite></blockquote>
+                <blockquote class="bubble" data-t>I'm going to pick the third-most obvious one.<cite>Andreas</cite></blockquote>
+                <blockquote class="bubble" data-t>I have an obscure hint: how much do you know about Polynesian agricultural societies?<cite>Ben</cite></blockquote>
+                <blockquote class="bubble" data-t>Your hint is 'numan'?! What does that even mean?<cite>Sandra</cite></blockquote>
+                <blockquote class="bubble" data-t>Two clues left? Only a real chicken would pass.<cite>Michael</cite></blockquote>
             </div>
         </section>
     </main>
@@ -1159,6 +1191,312 @@
         }
 
         const dots = () => el('span', { class: 'dots' }, el('span', {}, '.'), el('span', {}, '.'), el('span', {}, '.'));
+
+        // ---------- languages ----------
+        // The English text is the key. A missing translation shows the English text.
+
+        const TEXT = {
+            "ru": {
+                "Just One: the word-guessing party game, online with friends": "Just One: игра в слова с друзьями онлайн",
+                "Game": "Игра",
+                "Copy link": "Скопировать ссылку",
+                "Copied!": "Скопировано!",
+                "Copy failed": "Не удалось",
+                "Copy": "Копировать",
+                "Give a one-word hint to help a teammate guess the secret word. The catch: identical hints cancel out, so be clever, but not too clever. Start a game, share the link, and everyone plays on their own phone.": "Помогите другу угадать секретное слово: дайте подсказку из одного слова. Но одинаковые подсказки сгорают, поэтому думайте оригинально, но не слишком. Создайте игру, отправьте ссылку, и каждый играет со своего телефона.",
+                "Join a game": "Войти в игру",
+                "Start a new game": "Создать игру",
+                "Game id": "Код игры",
+                "Your name": "Ваше имя",
+                "Password": "Пароль",
+                "from your host": "его даст ведущий",
+                "what friends call you": "как вас зовут друзья",
+                "anything": "любой",
+                "leave empty for a random id": "пусто = случайный код",
+                "a game id": "код игры",
+                "your name": "ваше имя",
+                "a password": "пароль",
+                "Use the same name and password to get back into a game.": "С тем же именем и паролем можно вернуться в игру.",
+                "Join game": "Войти",
+                "Language": "Язык слов",
+                "Words": "Сколько слов",
+                "Create game": "Создать",
+                "Dutch": "Нидерландский",
+                "English": "Английский",
+                "French": "Французский",
+                "German": "Немецкий",
+                "Hungarian": "Венгерский",
+                "Italian": "Итальянский",
+                "Russian": "Русский",
+                "Ukrainian": "Украинский",
+                "Score": "Очки",
+                "Words left": "Осталось слов",
+                "Overheard at the table": "Подслушано за столом",
+                "I'm going to pick the third-most obvious one.": "Напишу третью по очевидности.",
+                "I have an obscure hint: how much do you know about Polynesian agricultural societies?": "У меня странная подсказка: что ты знаешь о земледелии в Полинезии?",
+                "Your hint is 'numan'?! What does that even mean?": "Твоя подсказка «нуман»?! Что это вообще значит?",
+                "Two clues left? Only a real chicken would pass.": "Осталось две подсказки? Пропустит только настоящая курица.",
+                "This game has ended": "Игра закончилась",
+                "Sorry, {0}.": "Увы: {0}.",
+                "Back to the start": "На главную",
+                "Reconnecting": "Переподключаемся",
+                "Oops, we lost the connection": "Ой, связь пропала",
+                "Please try again.": "Попробуйте ещё раз.",
+                "Reload": "Обновить",
+                "You joined from somewhere else": "Вы вошли в другом месте",
+                "You are playing as {0} in another tab or on another device.": "Вы играете под именем {0} в другой вкладке или на другом устройстве.",
+                "Play here instead": "Играть здесь",
+                "This game has expired": "Время игры истекло",
+                "Games end after 90 minutes without activity.": "Игра удаляется после 90 минут без действий.",
+                "Connection lost, reconnecting": "Связь потеряна, переподключаемся",
+                "Can't reach the game": "Нет связи с игрой",
+                "Check your internet connection and try again.": "Проверьте интернет и попробуйте ещё раз.",
+                "Try again": "Ещё раз",
+                "Please fill in {0}.": "Заполните: {0}.",
+                " and ": ", ",
+                "Connecting": "Подключаемся",
+                "✓ ready": "✓ готово",
+                "Removed as a duplicate": "Убрано: повтор",
+                "👑 host": "👑 ведущий",
+                "🤔 guessing": "🤔 угадывает",
+                "⚖️ judge": "⚖️ судья",
+                "Identical hints are removed automatically": "Одинаковые подсказки убираются автоматически",
+                "Click to cross out or restore": "Нажмите, чтобы вычеркнуть или вернуть",
+                "Got it!": "Есть!",
+                "{0} guessed it.": "{0}: слово угадано.",
+                "Missed": "Мимо",
+                "{0} guessed “{1}”, which cost an extra word.": "{0}: ответ «{1}». Минус ещё одно слово.",
+                "Passed": "Пропуск",
+                "{0} passed. 🐔": "{0}: пропуск. 🐔",
+                "Final round": "Последний раунд",
+                "Last round": "Прошлый раунд",
+                "Gather your crew!": "Собирайте компанию!",
+                "Send this link to your friends, or tell them the game id {0}.": "Отправьте друзьям ссылку или скажите код игры: {0}.",
+                "Start the game!": "Начать игру!",
+                "{0} players at the table.": "Игроков за столом: {0}.",
+                "You need at least one more player.": "Нужен ещё хотя бы один игрок.",
+                "You're in! Waiting for {0} to start the game ": "Вы в игре! Игру начнёт {0} ",
+                "Know someone else who wants to play?": "Знаете, кто ещё хочет поиграть?",
+                "One word…": "Одно слово…",
+                "Your hint": "Ваша подсказка",
+                "Hint locked in! Waiting for the others": "Подсказка принята! Ждём остальных",
+                "Help {0} guess this word:": "Угадывает {0}. Слово:",
+                "Write a one-word hint. If someone else writes the same hint, both are removed.": "Напишите подсказку из одного слова. Если кто-то напишет такую же, обе сгорят.",
+                "Give hint": "Отправить",
+                "Your guess…": "Ваш ответ…",
+                "Your guess": "Ваш ответ",
+                "Fingers crossed": "Держим кулаки",
+                "What's the word? Look at the hints below.": "Что это за слово? Подсказки ниже.",
+                "Guess": "Ответить",
+                "Passing costs one word; a wrong guess costs two": "Пропуск стоит одно слово, ошибка два",
+                "Chicken mode engaged": "Включён режим курицы",
+                "Pass 🐔": "Пропустить 🐔",
+                "A wrong guess costs two words; passing costs one.": "Ошибка стоит два слова, пропуск одно.",
+                "✓ Counts": "✓ Засчитать",
+                "✗ Nope": "✗ Нет",
+                "Noted": "Принято",
+                "{0} guessed": "{0} отвечает",
+                "The word was “{0}”. Does that count?": "Было слово «{0}». Засчитываем?",
+                "Flawless. Are you sure you're not sharing one brain?": "Безупречно. У вас точно не один мозг на всех?",
+                "Brilliant! Totally on the same wavelength.": "Блестяще! Вы на одной волне.",
+                "Great teamwork!": "Отличная команда!",
+                "Not bad. The chicken is mildly impressed.": "Неплохо. Курица слегка впечатлена.",
+                "Room for improvement. Maybe try less obscure hints?": "Есть куда расти. Может, подсказки попроще?",
+                "Ouch. Did everyone write the same hint?": "Ой. Все писали одну и ту же подсказку?",
+                "That's the last word!": "Слова закончились!",
+                "Play again": "Сыграть ещё",
+                "Welcome back! Catching up": "С возвращением! Догоняем игру",
+                "You're the guesser this round! 🙈": "В этом раунде угадываете вы! 🙈",
+                "The others are writing hints for a secret word. Duplicate hints get thrown out, then it's your turn to guess.": "Остальные пишут подсказки к секретному слову. Повторы уберут, а потом отвечаете вы.",
+                "Picking a word": "Выбираем слово",
+                "Hints are in! {0} is crossing out duplicates": "Подсказки готовы! Повторы вычёркивает {0}",
+                "You're the judge: cross out duplicate hints.": "Вы судья: вычеркните повторы.",
+                "Identical hints are already crossed out. Click any other hints that are too similar (like “prince” and “princess”) to cross them out too, then confirm.": "Одинаковые подсказки уже вычеркнуты. Нажмите на другие слишком похожие (например, «принц» и «принцесса») и подтвердите.",
+                "Sending the hints to {0}": "Отправляем подсказки. Угадывает {0}",
+                "Show the hints to {0}": "Показать подсказки ({0})",
+                "{0} is thinking": "{0} думает",
+                "{0} guessed “{1}” for “{2}”. {3} decides if it counts": "{0}: ответ «{1}», а слово «{2}». Решает {3}",
+                "the game id already exists": "игра с таким кодом уже есть",
+                "the game id does not exist": "игры с таким кодом нет",
+                "the password does not match the existing player's": "такое имя уже занято, и пароль не подходит",
+                "the game has already started": "игра уже началась",
+                "the game is full": "в игре нет мест",
+                "the server is full": "на сервере слишком много игр",
+                "the name or the password is too long": "имя или пароль слишком длинные",
+                "the game id may only contain letters, digits, - and _ (at most 32 characters)": "в коде игры можно только латинские буквы, цифры, - и _ (до 32 символов)"
+            },
+            "uk": {
+                "Just One: the word-guessing party game, online with friends": "Just One: гра у слова з друзями онлайн",
+                "Game": "Гра",
+                "Copy link": "Скопіювати посилання",
+                "Copied!": "Скопійовано!",
+                "Copy failed": "Не вдалося",
+                "Copy": "Копіювати",
+                "Give a one-word hint to help a teammate guess the secret word. The catch: identical hints cancel out, so be clever, but not too clever. Start a game, share the link, and everyone plays on their own phone.": "Допоможіть другові вгадати таємне слово: дайте підказку з одного слова. Але однакові підказки згорають, тому думайте оригінально, та не надто. Створіть гру, надішліть посилання, і кожен грає зі свого телефона.",
+                "Join a game": "Приєднатися до гри",
+                "Start a new game": "Створити гру",
+                "Game id": "Код гри",
+                "Your name": "Ваше ім’я",
+                "Password": "Пароль",
+                "from your host": "його дасть ведучий",
+                "what friends call you": "як вас називають друзі",
+                "anything": "будь-який",
+                "leave empty for a random id": "порожньо = випадковий код",
+                "a game id": "код гри",
+                "your name": "ваше ім’я",
+                "a password": "пароль",
+                "Use the same name and password to get back into a game.": "З тим самим іменем і паролем можна повернутися в гру.",
+                "Join game": "Увійти",
+                "Language": "Мова слів",
+                "Words": "Скільки слів",
+                "Create game": "Створити",
+                "Dutch": "Нідерландська",
+                "English": "Англійська",
+                "French": "Французька",
+                "German": "Німецька",
+                "Hungarian": "Угорська",
+                "Italian": "Італійська",
+                "Russian": "Російська",
+                "Ukrainian": "Українська",
+                "Score": "Очки",
+                "Words left": "Залишилося слів",
+                "Overheard at the table": "Підслухано за столом",
+                "I'm going to pick the third-most obvious one.": "Напишу третю за очевидністю.",
+                "I have an obscure hint: how much do you know about Polynesian agricultural societies?": "У мене дивна підказка: що ти знаєш про землеробство в Полінезії?",
+                "Your hint is 'numan'?! What does that even mean?": "Твоя підказка «нуман»?! Що це взагалі означає?",
+                "Two clues left? Only a real chicken would pass.": "Залишилося дві підказки? Пропустить лише справжня курка.",
+                "This game has ended": "Гра закінчилася",
+                "Sorry, {0}.": "На жаль: {0}.",
+                "Back to the start": "На головну",
+                "Reconnecting": "Перепідключаємося",
+                "Oops, we lost the connection": "Ой, зв’язок зник",
+                "Please try again.": "Спробуйте ще раз.",
+                "Reload": "Оновити",
+                "You joined from somewhere else": "Ви увійшли в іншому місці",
+                "You are playing as {0} in another tab or on another device.": "Ви граєте під іменем {0} в іншій вкладці або на іншому пристрої.",
+                "Play here instead": "Грати тут",
+                "This game has expired": "Час гри минув",
+                "Games end after 90 minutes without activity.": "Гра видаляється після 90 хвилин без дій.",
+                "Connection lost, reconnecting": "Зв’язок втрачено, перепідключаємося",
+                "Can't reach the game": "Немає зв’язку з грою",
+                "Check your internet connection and try again.": "Перевірте інтернет і спробуйте ще раз.",
+                "Try again": "Ще раз",
+                "Please fill in {0}.": "Заповніть: {0}.",
+                " and ": ", ",
+                "Connecting": "Підключаємося",
+                "✓ ready": "✓ готово",
+                "Removed as a duplicate": "Прибрано: повтор",
+                "👑 host": "👑 ведучий",
+                "🤔 guessing": "🤔 вгадує",
+                "⚖️ judge": "⚖️ суддя",
+                "Identical hints are removed automatically": "Однакові підказки прибираються автоматично",
+                "Click to cross out or restore": "Натисніть, щоб викреслити або повернути",
+                "Got it!": "Є!",
+                "{0} guessed it.": "{0}: слово вгадано.",
+                "Missed": "Мимо",
+                "{0} guessed “{1}”, which cost an extra word.": "{0}: відповідь «{1}». Мінус ще одне слово.",
+                "Passed": "Пропуск",
+                "{0} passed. 🐔": "{0}: пропуск. 🐔",
+                "Final round": "Останній раунд",
+                "Last round": "Минулий раунд",
+                "Gather your crew!": "Збирайте компанію!",
+                "Send this link to your friends, or tell them the game id {0}.": "Надішліть друзям посилання або скажіть код гри: {0}.",
+                "Start the game!": "Почати гру!",
+                "{0} players at the table.": "Гравців за столом: {0}.",
+                "You need at least one more player.": "Потрібен ще хоча б один гравець.",
+                "You're in! Waiting for {0} to start the game ": "Ви у грі! Гру почне {0} ",
+                "Know someone else who wants to play?": "Знаєте, хто ще хоче пограти?",
+                "One word…": "Одне слово…",
+                "Your hint": "Ваша підказка",
+                "Hint locked in! Waiting for the others": "Підказку прийнято! Чекаємо на інших",
+                "Help {0} guess this word:": "Вгадує {0}. Слово:",
+                "Write a one-word hint. If someone else writes the same hint, both are removed.": "Напишіть підказку з одного слова. Якщо хтось напише таку саму, обидві згорять.",
+                "Give hint": "Надіслати",
+                "Your guess…": "Ваша відповідь…",
+                "Your guess": "Ваша відповідь",
+                "Fingers crossed": "Тримаємо кулаки",
+                "What's the word? Look at the hints below.": "Що це за слово? Підказки нижче.",
+                "Guess": "Відповісти",
+                "Passing costs one word; a wrong guess costs two": "Пропуск коштує одне слово, помилка два",
+                "Chicken mode engaged": "Увімкнено режим курки",
+                "Pass 🐔": "Пропустити 🐔",
+                "A wrong guess costs two words; passing costs one.": "Помилка коштує два слова, пропуск одне.",
+                "✓ Counts": "✓ Зарахувати",
+                "✗ Nope": "✗ Ні",
+                "Noted": "Прийнято",
+                "{0} guessed": "{0} відповідає",
+                "The word was “{0}”. Does that count?": "Було слово «{0}». Зараховуємо?",
+                "Flawless. Are you sure you're not sharing one brain?": "Бездоганно. У вас точно не один мозок на всіх?",
+                "Brilliant! Totally on the same wavelength.": "Блискуче! Ви на одній хвилі.",
+                "Great teamwork!": "Чудова команда!",
+                "Not bad. The chicken is mildly impressed.": "Непогано. Курка трохи вражена.",
+                "Room for improvement. Maybe try less obscure hints?": "Є куди рости. Може, простіші підказки?",
+                "Ouch. Did everyone write the same hint?": "Ой. Усі писали ту саму підказку?",
+                "That's the last word!": "Слова закінчилися!",
+                "Play again": "Зіграти ще",
+                "Welcome back! Catching up": "З поверненням! Наздоганяємо гру",
+                "You're the guesser this round! 🙈": "У цьому раунді вгадуєте ви! 🙈",
+                "The others are writing hints for a secret word. Duplicate hints get thrown out, then it's your turn to guess.": "Інші пишуть підказки до таємного слова. Повтори приберуть, а потім відповідаєте ви.",
+                "Picking a word": "Обираємо слово",
+                "Hints are in! {0} is crossing out duplicates": "Підказки готові! Повтори викреслює {0}",
+                "You're the judge: cross out duplicate hints.": "Ви суддя: викресліть повтори.",
+                "Identical hints are already crossed out. Click any other hints that are too similar (like “prince” and “princess”) to cross them out too, then confirm.": "Однакові підказки вже викреслено. Натисніть на інші надто схожі (наприклад, «принц» і «принцеса») і підтвердьте.",
+                "Sending the hints to {0}": "Надсилаємо підказки. Вгадує {0}",
+                "Show the hints to {0}": "Показати підказки ({0})",
+                "{0} is thinking": "{0} думає",
+                "{0} guessed “{1}” for “{2}”. {3} decides if it counts": "{0}: відповідь «{1}», а слово «{2}». Вирішує {3}",
+                "the game id already exists": "гра з таким кодом уже є",
+                "the game id does not exist": "гри з таким кодом немає",
+                "the password does not match the existing player's": "таке ім’я вже зайняте, і пароль не підходить",
+                "the game has already started": "гра вже почалася",
+                "the game is full": "у грі немає місць",
+                "the server is full": "на сервері забагато ігор",
+                "the name or the password is too long": "ім’я або пароль задовгі",
+                "the game id may only contain letters, digits, - and _ (at most 32 characters)": "у коді гри можна лише латинські літери, цифри, - та _ (до 32 символів)"
+            }
+        };
+
+        const LANG = (() => {
+            const known = ['en', 'ru', 'uk'];
+            try {
+                const saved = localStorage.getItem('justone_lang');
+                if (known.includes(saved)) return saved;
+            } catch (e) { /* storage unavailable */ }
+            for (const l of navigator.languages || []) {
+                const code = l.slice(0, 2).toLowerCase();
+                if (code === 'be') return 'ru';
+                if (known.includes(code)) return code;
+            }
+            return 'en';
+        })();
+
+        const lookup = (en) => (TEXT[LANG] && Object.hasOwn(TEXT[LANG], en) ? TEXT[LANG][en] : en);
+        // translated text with {0}, {1}... replaced by plain text
+        const t = (en, ...args) => lookup(en).replace(/\{(\d)\}/g, (_, i) => args[i]);
+        // the same, but the arguments can be elements: returns a list of children for el()
+        const tt = (en, ...args) => lookup(en).split(/\{(\d)\}/).map((part, i) => (i % 2 ? args[part] : part));
+
+        (function translatePage() {
+            document.documentElement.lang = LANG;
+            document.title = t(document.title);
+            const clean = (text) => text.replace(/\s+/g, ' ').trim();
+            for (const e of document.querySelectorAll('[data-t]')) {
+                // only the first text: a quote also contains the name of its author
+                e.firstChild.data = t(clean(e.firstChild.data));
+            }
+            for (const e of document.querySelectorAll('input')) {
+                if (e.placeholder) e.placeholder = t(e.placeholder);
+                if (e.dataset.label) e.dataset.label = t(e.dataset.label);
+            }
+            $('new_word_list').value = { ru: 'russian', uk: 'ukrainian' }[LANG] || 'english';
+            for (const b of document.querySelectorAll('[data-lang]')) {
+                b.setAttribute('aria-pressed', b.dataset.lang === LANG);
+                b.onclick = () => {
+                    try { localStorage.setItem('justone_lang', b.dataset.lang); } catch (e) { return; }
+                    location.reload();
+                };
+            }
+        })();
 
         // ---------- state ----------
 
@@ -1259,9 +1597,9 @@
                     // the game is gone (finished or expired) or the password no longer matches
                     setBanner(null);
                     creds = null;
-                    showOverlay('This game has ended', 'Sorry, ' + reason + '.', 'Back to the start', () => (location.href = '/'));
+                    showOverlay(t('This game has ended'), t('Sorry, {0}.', t(reason)), t('Back to the start'), () => (location.href = '/'));
                 },
-                () => setBanner('Reconnecting'));
+                () => setBanner(t('Reconnecting')));
         }
 
         function connectionClosed(event) {
@@ -1269,19 +1607,19 @@
             if (!creds) {
                 // not in a game yet
                 $('join_error').textContent = $('new_error').textContent = '';
-                showOverlay('Oops, we lost the connection', 'Please try again.', 'Reload', () => location.reload());
+                showOverlay(t('Oops, we lost the connection'), t('Please try again.'), t('Reload'), () => location.reload());
                 return;
             }
             if (S.phase === 'finished') return; // the game has been removed from the server
             if (event.reason === 'reconnected elsewhere') {
-                showOverlay('You joined from somewhere else',
-                    'You are playing as ' + creds.name + ' in another tab or on another device.',
-                    'Play here instead', () => { hideOverlay(); retries = 0; reconnect(); });
+                showOverlay(t('You joined from somewhere else'),
+                    t('You are playing as {0} in another tab or on another device.', creds.name),
+                    t('Play here instead'), () => { hideOverlay(); retries = 0; reconnect(); });
                 return;
             }
             if (event.reason === 'game expired') {
                 creds = null;
-                showOverlay('This game has expired', 'Games end after 90 minutes without activity.', 'Back to the start', () => (location.href = '/'));
+                showOverlay(t('This game has expired'), t('Games end after 90 minutes without activity.'), t('Back to the start'), () => (location.href = '/'));
                 return;
             }
             scheduleReconnect();
@@ -1289,10 +1627,10 @@
 
         function scheduleReconnect() {
             if (retryTimer !== null) return;
-            setBanner('Connection lost, reconnecting');
+            setBanner(t('Connection lost, reconnecting'));
             if (retries >= 8) {
                 setBanner(null);
-                showOverlay('Can\'t reach the game', 'Check your internet connection and try again.', 'Try again', () => { hideOverlay(); retries = 0; reconnect(); });
+                showOverlay(t('Can\'t reach the game'), t('Check your internet connection and try again.'), t('Try again'), () => { hideOverlay(); retries = 0; reconnect(); });
                 return;
             }
             const delay = Math.min(500 * 2 ** retries, 10000);
@@ -1328,7 +1666,7 @@
         function missing(fields, errorEl) {
             const empty = fields.filter((f) => f.value.trim() === '');
             if (empty.length === 0) return false;
-            errorEl.textContent = 'Please fill in ' + empty.map((f) => f.dataset.label).join(' and ') + '.';
+            errorEl.textContent = t('Please fill in {0}.', empty.map((f) => f.dataset.label).join(t(' and ')));
             empty[0].focus();
             return true;
         }
@@ -1350,7 +1688,7 @@
                 game_id: $('join_game_id').value.trim(),
                 name: $('join_name').value.trim(),
                 password: $('join_password').value,
-            }, (reason) => (err.textContent = 'Sorry, ' + reason + '.'), () => err.replaceChildren('Connecting', dots()));
+            }, (reason) => (err.textContent = t('Sorry, {0}.', t(reason))), () => err.replaceChildren(t('Connecting'), dots()));
         };
 
         $('new_form').onsubmit = (e) => {
@@ -1366,7 +1704,7 @@
                 password: $('new_password').value,
                 word_list: $('new_word_list').value,
                 word_count: parseInt($('new_word_count').value, 10) || 13,
-            }, (reason) => (err.textContent = 'Sorry, ' + reason + '.'), () => err.replaceChildren('Connecting', dots()));
+            }, (reason) => (err.textContent = t('Sorry, {0}.', t(reason))), () => err.replaceChildren(t('Connecting'), dots()));
         };
 
         (function initLobby() {
@@ -1393,15 +1731,16 @@
         $('copy_link').onclick = async () => {
             try {
                 await navigator.clipboard.writeText(inviteLink());
-                $('copy_link').textContent = 'Copied!';
+                $('copy_link').textContent = t('Copied!');
             } catch (e) {
-                $('copy_link').textContent = 'Copy failed';
+                $('copy_link').textContent = t('Copy failed');
             }
-            setTimeout(() => ($('copy_link').textContent = 'Copy link'), 1500);
+            setTimeout(() => ($('copy_link').textContent = t('Copy link')), 1500);
         };
 
         function showGame() {
             $('intro').hidden = true;
+            $('langs').hidden = true;
             $('quotes').hidden = true;
             $('lobby').hidden = true;
             $('game').hidden = false;
@@ -1455,17 +1794,17 @@
                 } else if (h.status === 'ready') {
                     board = i === S.me && S.myHint
                         ? el('div', { class: 'board' }, el('span', { class: 'text' }, S.myHint))
-                        : el('div', { class: 'board ready' }, el('span', { class: 'tick' }, '✓ ready'));
+                        : el('div', { class: 'board ready' }, el('span', { class: 'tick' }, t('✓ ready')));
                 } else if (h.status === 'removed') {
-                    board = el('div', { class: 'board removed', title: 'Removed as a duplicate' }, '✕');
+                    board = el('div', { class: 'board removed', title: t('Removed as a duplicate') }, '✕');
                 } else {
                     board = el('div', { class: 'board' + (h.struck ? ' struck' : '') }, el('span', { class: 'text' }, h.text || ''));
                 }
 
                 let badge = null;
-                if (!inRound && S.phase !== 'finished' && i === 0) badge = '👑 host';
-                else if (inRound && i === S.guesser) badge = '🤔 guessing';
-                else if (inRound && i === S.judge) badge = '⚖️ judge';
+                if (!inRound && S.phase !== 'finished' && i === 0) badge = t('👑 host');
+                else if (inRound && i === S.guesser) badge = t('🤔 guessing');
+                else if (inRound && i === S.judge) badge = t('⚖️ judge');
 
                 const pickable = picking && i !== S.guesser && h.status === 'shown';
                 const classes = ['easel', 'c' + (i % 6)];
@@ -1476,7 +1815,7 @@
 
                 return el('div', {
                     class: classes.join(' '),
-                    title: pickable ? (h.auto ? 'Identical hints are removed automatically' : 'Click to cross out or restore') : null,
+                    title: pickable ? t(h.auto ? 'Identical hints are removed automatically' : 'Click to cross out or restore') : null,
                     onclick: pickable && !h.auto ? () => { h.struck = !h.struck; renderTable(); } : null,
                 },
                     badge && el('span', { class: 'badge' }, badge),
@@ -1487,9 +1826,9 @@
         }
 
         const OUTCOME = {
-            correct: ['Got it!', (g, w) => [name(g) + ' guessed it.']],
-            wrong: ['Missed', (g, w, guess) => [name(g) + ' guessed “', el('b', {}, guess), '”, which cost an extra word.']],
-            passed: ['Passed', (g) => [name(g) + ' passed. 🐔']],
+            correct: ['Got it!', (g) => tt('{0} guessed it.', name(g))],
+            wrong: ['Missed', (g, w, guess) => tt('{0} guessed “{1}”, which cost an extra word.', name(g), el('b', {}, guess))],
+            passed: ['Passed', (g) => tt('{0} passed. 🐔', name(g))],
         };
 
         function renderLastRound() {
@@ -1506,8 +1845,8 @@
                 .filter(Boolean);
 
             box.replaceChildren(
-                el('div', { class: 'label' }, S.phase === 'finished' ? 'Final round' : 'Last round'),
-                el('div', { class: 'stamp ' + r.outcome }, stamp),
+                el('div', { class: 'label' }, t(S.phase === 'finished' ? 'Final round' : 'Last round')),
+                el('div', { class: 'stamp ' + r.outcome }, t(stamp)),
                 el('div', { class: 'word' }, r.word_to_guess),
                 el('div', { class: 'what' }, describe(r.guess_user, r.word_to_guess, guess)),
                 hints.length ? el('div', { class: 'chips' }, hints) : null);
@@ -1530,29 +1869,29 @@
                 '🔗', el('a', { href: inviteLink() }, inviteLink()),
                 el('button', {
                     class: 'small plain', type: 'button', onclick: (e) => {
-                        navigator.clipboard.writeText(inviteLink()).then(() => (e.target.textContent = 'Copied!'), () => { });
+                        navigator.clipboard.writeText(inviteLink()).then(() => (e.target.textContent = t('Copied!')), () => { });
                     }
-                }, 'Copy'));
+                }, t('Copy')));
 
             if (S.me === 0) {
                 const enough = S.players.length >= 2;
                 setPrompt(false,
-                    el('p', { class: 'big' }, 'Gather your crew!'),
-                    el('p', {}, 'Send this link to your friends, or tell them the game id ', el('b', {}, S.gameId), '.'),
+                    el('p', { class: 'big' }, t('Gather your crew!')),
+                    el('p', {}, ...tt('Send this link to your friends, or tell them the game id {0}.', el('b', {}, S.gameId))),
                     invite,
                     el('div', { class: 'row' },
-                        el('button', { type: 'button', class: 'go', disabled: !enough, onclick: () => send({ type: 'StartGame' }) }, 'Start the game!'),
-                        el('span', { class: 'muted' }, enough ? S.players.length + ' players at the table.' : 'You need at least one more player.')));
+                        el('button', { type: 'button', class: 'go', disabled: !enough, onclick: () => send({ type: 'StartGame' }) }, t('Start the game!')),
+                        el('span', { class: 'muted' }, enough ? t('{0} players at the table.', S.players.length) : t('You need at least one more player.'))));
             } else {
                 setPrompt(false,
-                    el('p', { class: 'big' }, 'You\'re in! Waiting for ', name(0), ' to start the game ', dots()),
-                    el('p', { class: 'muted' }, 'Know someone else who wants to play?'),
+                    el('p', { class: 'big' }, t('You\'re in! Waiting for {0} to start the game ', name(0)), dots()),
+                    el('p', { class: 'muted' }, t('Know someone else who wants to play?')),
                     invite);
             }
         }
 
         function hintPrompt() {
-            const input = el('input', { placeholder: 'One word…', maxlength: 40, autocomplete: 'off', 'aria-label': 'Your hint' });
+            const input = el('input', { placeholder: t('One word…'), maxlength: 40, autocomplete: 'off', 'aria-label': t('Your hint') });
             const submit = () => {
                 const word = input.value.trim();
                 if (!word) return input.focus();
@@ -1560,53 +1899,53 @@
                 S.myHint = word;
                 S.hintFor = S.word;
                 S.hints[S.me].status = 'ready';
-                waitingPrompt('Hint locked in! Waiting for the others');
+                waitingPrompt(t('Hint locked in! Waiting for the others'));
                 renderTable();
             };
             input.onkeydown = (e) => { if (e.key === 'Enter') submit(); };
             setPrompt(true,
-                el('p', {}, 'Help ', el('b', {}, name(S.guesser)), ' guess this word:'),
+                el('p', {}, ...tt('Help {0} guess this word:', el('b', {}, name(S.guesser)))),
                 el('div', { class: 'word-card' }, S.word),
-                el('p', { class: 'muted' }, 'Write a one-word hint. If someone else writes the same hint, both are removed.'),
-                el('div', { class: 'row' }, input, el('button', { type: 'button', onclick: submit }, 'Give hint')));
+                el('p', { class: 'muted' }, t('Write a one-word hint. If someone else writes the same hint, both are removed.')),
+                el('div', { class: 'row' }, input, el('button', { type: 'button', onclick: submit }, t('Give hint'))));
         }
 
         function guessPrompt() {
-            const input = el('input', { placeholder: 'Your guess…', maxlength: 60, autocomplete: 'off', 'aria-label': 'Your guess' });
+            const input = el('input', { placeholder: t('Your guess…'), maxlength: 60, autocomplete: 'off', 'aria-label': t('Your guess') });
             const guess = () => {
                 const word = input.value.trim();
                 if (!word) return input.focus();
                 send({ type: 'WordGuess', word });
-                waitingPrompt('Fingers crossed');
+                waitingPrompt(t('Fingers crossed'));
             };
             input.onkeydown = (e) => { if (e.key === 'Enter') guess(); };
             setPrompt(true,
-                el('p', { class: 'big' }, 'What\'s the word? Look at the hints below.'),
+                el('p', { class: 'big' }, t('What\'s the word? Look at the hints below.')),
                 el('div', { class: 'row' },
                     input,
-                    el('button', { type: 'button', class: 'go', onclick: guess }, 'Guess'),
+                    el('button', { type: 'button', class: 'go', onclick: guess }, t('Guess')),
                     el('button', {
-                        type: 'button', class: 'plain', title: 'Passing costs one word; a wrong guess costs two',
-                        onclick: () => { send({ type: 'WordGuess', word: '' }); waitingPrompt('Chicken mode engaged'); }
-                    }, 'Pass 🐔')),
-                el('p', { class: 'muted' }, 'A wrong guess costs two words; passing costs one.'));
+                        type: 'button', class: 'plain', title: t('Passing costs one word; a wrong guess costs two'),
+                        onclick: () => { send({ type: 'WordGuess', word: '' }); waitingPrompt(t('Chicken mode engaged')); }
+                    }, t('Pass 🐔'))),
+                el('p', { class: 'muted' }, t('A wrong guess costs two words; passing costs one.')));
         }
 
         function judgePrompt() {
-            const yes = el('button', { type: 'button', class: 'go hold', disabled: true }, '✓ Counts');
-            const no = el('button', { type: 'button', class: 'stop hold', disabled: true }, '✗ Nope');
+            const yes = el('button', { type: 'button', class: 'go hold', disabled: true }, t('✓ Counts'));
+            const no = el('button', { type: 'button', class: 'stop hold', disabled: true }, t('✗ Nope'));
             const decide = (accept) => {
                 send({ type: 'AcceptGuess', accept });
-                waitingPrompt('Noted');
+                waitingPrompt(t('Noted'));
             };
             yes.onclick = () => decide(true);
             no.onclick = () => decide(false);
             // a short pause against accidental clicks
             setTimeout(() => { yes.disabled = false; no.disabled = false; }, 1000);
             setPrompt(true,
-                el('p', {}, el('b', {}, name(S.guesser)), ' guessed'),
+                el('p', {}, ...tt('{0} guessed', el('b', {}, name(S.guesser)))),
                 el('div', { class: 'word-card' }, S.guess),
-                el('p', { class: 'big' }, 'The word was “', S.word, '”. Does that count?'),
+                el('p', { class: 'big' }, t('The word was “{0}”. Does that count?', S.word)),
                 el('div', { class: 'row' }, yes, no));
         }
 
@@ -1621,13 +1960,13 @@
                                 ratio >= 0.2 ? 'Room for improvement. Maybe try less obscure hints?' :
                                     'Ouch. Did everyone write the same hint?';
             setPrompt(false, el('div', { class: 'finale' },
-                el('p', { class: 'big' }, 'That\'s the last word!'),
+                el('p', { class: 'big' }, t('That\'s the last word!')),
                 el('div', { class: 'points' }, points, el('small', {}, ' / ' + total)),
-                el('p', { class: 'big' }, verdict),
+                el('p', { class: 'big' }, t(verdict)),
                 el('button', {
                     type: 'button', class: 'go',
                     onclick: () => (location.href = '/?new=1&game_id=' + encodeURIComponent(S.gameId))
-                }, 'Play again')));
+                }, t('Play again'))));
         }
 
         // ---------- server messages ----------
@@ -1646,7 +1985,7 @@
                     S.players = [];
                     S.hints = [];
                     S.phase = 'waiting';
-                    waitingPrompt('Welcome back! Catching up');
+                    waitingPrompt(t('Welcome back! Catching up'));
                     break;
 
                 case 'UserAdded':
@@ -1677,10 +2016,10 @@
                     S.guess = null;
                     if (S.me === S.guesser) {
                         setPrompt(false,
-                            el('p', { class: 'big' }, 'You\'re the guesser this round! 🙈'),
-                            el('p', {}, 'The others are writing hints for a secret word. Duplicate hints get thrown out, then it\'s your turn to guess.'));
+                            el('p', { class: 'big' }, t('You\'re the guesser this round! 🙈')),
+                            el('p', {}, t('The others are writing hints for a secret word. Duplicate hints get thrown out, then it\'s your turn to guess.')));
                     } else {
-                        waitingPrompt('Picking a word');
+                        waitingPrompt(t('Picking a word'));
                     }
                     render();
                     break;
@@ -1695,7 +2034,7 @@
                     if (msg.user === S.me) {
                         // replayed after reconnecting: our hint is already in
                         if (S.hintFor === S.word) S.myHint = S.lastHint;
-                        waitingPrompt('Hint locked in! Waiting for the others');
+                        waitingPrompt(t('Hint locked in! Waiting for the others'));
                     }
                     renderTable();
                     break;
@@ -1708,22 +2047,21 @@
                             ? { status: 'shown', text: w[0], struck: w[1], auto: w[1] }
                             : { status: 'shown', text: '', struck: false, auto: true };
                     });
-                    if (S.me !== S.judge) waitingPrompt('Hints are in! ', name(S.judge), ' is crossing out duplicates');
+                    if (S.me !== S.judge) waitingPrompt(t('Hints are in! {0} is crossing out duplicates', name(S.judge)));
                     renderTable();
                     break;
 
                 case 'ManualDuplicateEliminationRequest':
                     setPrompt(true,
-                        el('p', { class: 'big' }, 'You\'re the judge: cross out duplicate hints.'),
-                        el('p', {}, 'Identical hints are already crossed out. Click any other hints that are too similar ',
-                            '(like “prince” and “princess”) to cross them out too, then confirm.'),
+                        el('p', { class: 'big' }, t('You\'re the judge: cross out duplicate hints.')),
+                        el('p', {}, t('Identical hints are already crossed out. Click any other hints that are too similar (like “prince” and “princess”) to cross them out too, then confirm.')),
                         el('button', {
                             type: 'button', class: 'go', onclick: () => {
                                 const ids = S.hints.map((h, i) => (h.struck && !h.auto ? i : -1)).filter((i) => i >= 0);
                                 send({ type: 'ManualDuplicateElimination', ids });
-                                waitingPrompt('Sending the hints to ', name(S.guesser));
+                                waitingPrompt(t('Sending the hints to {0}', name(S.guesser)));
                             }
-                        }, 'Show the hints to ' + name(S.guesser)));
+                        }, t('Show the hints to {0}', name(S.guesser))));
                     renderTable();
                     break;
 
@@ -1736,7 +2074,7 @@
                         else if (h && h.text) S.hints[i] = { ...h, status: 'shown', struck: true };
                         else S.hints[i] = { status: 'removed', text: null, struck: true, auto: true };
                     });
-                    if (S.me !== S.guesser) waitingPrompt(name(S.guesser), ' is thinking');
+                    if (S.me !== S.guesser) waitingPrompt(t('{0} is thinking', name(S.guesser)));
                     renderTable();
                     break;
 
@@ -1752,7 +2090,7 @@
                         if (i !== S.guesser && w) S.hints[i] = { status: 'shown', text: w[0], struck: w[1], auto: true };
                     });
                     if (S.me !== S.judge) {
-                        waitingPrompt(name(S.guesser), ' guessed “', S.guess, '” for “', S.word, '”. ', name(S.judge), ' decides if it counts');
+                        waitingPrompt(t('{0} guessed “{1}” for “{2}”. {3} decides if it counts', name(S.guesser), S.guess, S.word, name(S.judge)));
                     }
                     renderTable();
                     break;
@@ -1778,18 +2116,6 @@
                 default:
                     console.log('Unknown message', msg);
             }
-        }
-    </script>
-
-    <script>
-        // Cloudflare Web Analytics (no cookies): only on the public site, so that self-hosted
-        // copies of the game do not report their visitors there
-        if (location.hostname === 'justone.hoist.workers.dev') {
-            const beacon = document.createElement('script');
-            beacon.type = 'module';
-            beacon.src = 'https://static.cloudflareinsights.com/beacon.min.js';
-            beacon.dataset.cfBeacon = JSON.stringify({ token: '87455eed4e4c4aaaac212b7cfe5a0fb1' });
-            document.body.append(beacon);
         }
     </script>
 </body>

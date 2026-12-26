@@ -21,6 +21,11 @@ const FAVICON_SVG: &str = include_str!("../public/favicon.svg");
 const FAVICON_ICO: &[u8] = include_bytes!("../public/favicon.ico");
 const TOUCH_ICON: &[u8] = include_bytes!("../public/apple-touch-icon.png");
 
+/// Limits against clients that fill the memory: the largest valid message is far below 4 KiB.
+const MAX_MESSAGE: usize = 4096;
+const MAX_ROOMS: usize = 500;
+const SERVER_FULL: &str = "the server is full";
+
 type Tx = mpsc::UnboundedSender<Message>;
 
 struct Connection {
@@ -110,7 +115,9 @@ async fn chat(
     } else {
         requested
     };
-    ws.on_upgrade(move |socket| connection(socket, game_id, rooms))
+    ws.max_message_size(MAX_MESSAGE)
+        .max_frame_size(MAX_MESSAGE)
+        .on_upgrade(move |socket| connection(socket, game_id, rooms))
         .into_response()
 }
 
@@ -128,9 +135,21 @@ async fn connection(socket: WebSocket, game_id: String, rooms: Rooms) {
         }
     });
 
-    let valid = room::valid_game_id(&game_id);
     let id = NEXT_CONNECTION.fetch_add(1, Ordering::Relaxed);
-    if valid {
+    let problem = {
+        let rooms = rooms.lock().unwrap();
+        if !room::valid_game_id(&game_id) {
+            Some(room::INVALID_GAME_ID)
+        } else if rooms.len() >= MAX_ROOMS && !rooms.contains_key(&game_id) {
+            Some(SERVER_FULL)
+        } else {
+            None
+        }
+    };
+    let valid = problem.is_none();
+    if let Some(reason) = problem {
+        let _ = tx.send(text(&room::rejected(reason)));
+    } else {
         rooms
             .lock()
             .unwrap()
@@ -148,8 +167,6 @@ async fn connection(socket: WebSocket, game_id: String, rooms: Rooms) {
                     tx: tx.clone(),
                 },
             );
-    } else {
-        let _ = tx.send(text(&room::rejected(room::INVALID_GAME_ID)));
     }
 
     while let Some(Ok(msg)) = stream.next().await {

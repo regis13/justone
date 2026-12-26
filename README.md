@@ -22,7 +22,7 @@ Screenshots
 
 Word lists
 ----------
-The game comes with its own word lists, picked for this game: more than 4,600 words in six languages,
+The game comes with its own word lists, picked for this game: more than 7,500 words in eight languages,
 so you can play many games before a word comes back. Words never repeat within a game.
 
 | Language  | Words |
@@ -33,6 +33,8 @@ so you can play many games before a word comes back. Words never repeat within a
 | Dutch     |   558 |
 | Hungarian |   544 |
 | Italian   |   368 |
+| Russian   | 2,033 |
+| Ukrainian |   850 |
 
 When you start a game, you choose the language and how many words to play (13 by default).
 
@@ -40,6 +42,11 @@ Want to play in another language, or with your own words? A word list is a plain
 word per line in `include/words_*.txt`. To add one, add the file, a variant to `WordList` in
 `src/game.rs`, and an option to the word list menu in `public/index.html`. New lists are very welcome
 as pull requests!
+
+The Russian list is a selection from [Roman-/dicts](https://github.com/Roman-/dicts) (CC0 1.0).
+
+The page itself is available in English, Russian and Ukrainian. The texts are in `TEXT` in
+`public/index.html`.
 
 Hosting
 -------

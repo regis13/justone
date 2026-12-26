@@ -20,6 +20,10 @@ pub enum WordList {
     German,
     #[serde(rename = "french")]
     French,
+    #[serde(rename = "russian")]
+    Russian,
+    #[serde(rename = "ukrainian")]
+    Ukrainian,
 }
 
 impl WordList {
@@ -31,12 +35,29 @@ impl WordList {
             WordList::German => include_str!("../include/words_de.txt"),
             WordList::Hungarian => include_str!("../include/words_hu.txt"),
             WordList::Italian => include_str!("../include/words_it.txt"),
+            WordList::Russian => include_str!("../include/words_ru.txt"),
+            WordList::Ukrainian => include_str!("../include/words_uk.txt"),
         };
         text.lines()
             .map(str::trim)
             .filter(|l| !l.is_empty())
             .collect()
     }
+}
+
+pub const MAX_PLAYERS: usize = 20;
+/// Longest name, password, hint or guess, in characters. The page limits its fields to less.
+pub const MAX_TEXT: usize = 64;
+
+/// The form in which words are compared: without case, spaces at the ends and apostrophes, and
+/// with the Russian "ё" as "е", because many people write it that way.
+fn normalize(word: &str) -> String {
+    word.trim()
+        .to_lowercase()
+        .chars()
+        .filter(|c| !matches!(c, '\'' | '’' | 'ʼ' | '`' | '\u{301}'))
+        .map(|c| if c == 'ё' { 'е' } else { c })
+        .collect()
 }
 
 /// A message to a client. Serializes to the JSON the web client expects.
@@ -190,6 +211,9 @@ impl Game {
         password: String,
         out: &mut Outbox,
     ) -> Result<usize, String> {
+        if name.chars().count() > MAX_TEXT || password.chars().count() > MAX_TEXT {
+            return Err("the name or the password is too long".into());
+        }
         if let Some(i) = self.players.iter().position(|p| p.name == name) {
             if self.players[i].password != password {
                 return Err("the password does not match the existing player's".into());
@@ -201,6 +225,9 @@ impl Game {
 
         if self.state != State::WaitingForPlayers {
             return Err("the game has already started".into());
+        }
+        if self.players.len() >= MAX_PLAYERS {
+            return Err("the game is full".into());
         }
 
         // inform all other players
@@ -247,7 +274,7 @@ impl Game {
             return;
         }
 
-        self.players[player].word_guess = Some(word);
+        self.players[player].word_guess = Some(word.chars().take(MAX_TEXT).collect());
 
         if self
             .players
@@ -293,7 +320,8 @@ impl Game {
         }
 
         let word = word.trim().to_string();
-        let exact = word.to_lowercase() == self.word_to_guess.trim().to_lowercase();
+        let word: String = word.chars().take(MAX_TEXT).collect();
+        let exact = normalize(&word) == normalize(&self.word_to_guess);
         self.players[player].word_guess = if word.is_empty() { None } else { Some(word) };
 
         if self.players[player].word_guess.is_none() {
@@ -415,7 +443,7 @@ impl Game {
         for i in 0..self.players.len() {
             for j in 0..i {
                 let duplicate = match (&self.players[i].word_guess, &self.players[j].word_guess) {
-                    (Some(w1), Some(w2)) => w1.eq_ignore_ascii_case(w2),
+                    (Some(w1), Some(w2)) => normalize(w1) == normalize(w2),
                     _ => false,
                 };
                 if duplicate {
@@ -775,5 +803,33 @@ mod tests {
         // once exhausted, the list starts over
         g.next_round(&mut Outbox::default());
         assert_eq!(g.used_words.len(), 1);
+    }
+
+    #[test]
+    fn words_are_compared_in_any_alphabet() {
+        for (a, b) in [
+            ("Дом", "дом "),
+            ("ЁЖ", "еж"),
+            ("М'яч", "м’яч"),
+            ("Їжак", "їжак"),
+            ("Prince", "prince"),
+        ] {
+            assert_eq!(normalize(a), normalize(b));
+        }
+        // "и" and "й" are different letters, and so are the Ukrainian "и", "і" and "ї"
+        for (a, b) in [("мой", "мои"), ("кит", "кіт"), ("іжак", "їжак")] {
+            assert_ne!(normalize(a), normalize(b));
+        }
+    }
+
+    #[test]
+    fn long_names_and_full_games_are_rejected() {
+        let mut g = Game::new("g".into(), WordList::Russian, 1, 1);
+        let mut out = Outbox::default();
+        assert!(g.join("x".repeat(MAX_TEXT + 1), "p".into(), &mut out).is_err());
+        for i in 0..MAX_PLAYERS {
+            assert!(g.join(format!("p{i}"), "p".into(), &mut out).is_ok());
+        }
+        assert!(g.join("late".into(), "p".into(), &mut out).is_err());
     }
 }
